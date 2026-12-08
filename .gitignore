@@ -1,0 +1,6 @@
+# Build cache
+.gobuild-cache.json
+
+# Go workspace files
+go.work
+go.work.sum
